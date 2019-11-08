@@ -1,1 +1,1 @@
-Welcome to the pub2tools wiki!
+Documentation for Pub2Tools can be found at https://pub2tools.readthedocs.io/.
